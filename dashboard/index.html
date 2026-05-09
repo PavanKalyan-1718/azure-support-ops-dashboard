@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Azure Support Ops Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="hero">
+        <p class="eyebrow">Azure Operations View</p>
+        <h1>Support Ops Dashboard</h1>
+        <p>Monitor SLA health, support queue pressure, and incident trends in a single operational view.</p>
+      </header>
+      <section class="cards" id="cards"></section>
+      <section class="panels">
+        <article class="panel">
+          <h2>Ticket Queue Mix</h2>
+          <div id="queue"></div>
+        </article>
+        <article class="panel">
+          <h2>Weekly Trend</h2>
+          <div id="trend"></div>
+        </article>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
